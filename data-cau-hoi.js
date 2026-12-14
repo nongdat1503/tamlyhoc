@@ -1251,3 +1251,4 @@ const QUESTIONS_DATA = [
         answer: 1,
         explanation: "Chắp ghép là cách ghép các bộ phận của nhiều sự vật khác nhau thành hình ảnh mới mà các bộ phận đó vẫn giữ nguyên đặc điểm ban đầu."
     }
+];
