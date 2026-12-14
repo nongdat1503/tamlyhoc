@@ -1173,8 +1173,3 @@ const QUESTIONS_DATA = [
         explanation: "Chắp ghép là cách ghép các bộ phận của nhiều sự vật khác nhau thành hình ảnh mới mà các bộ phận đó vẫn giữ nguyên đặc điểm ban đầu."
     }
 ];
-```[cite: 1, 2]
-
-
-
-Bạn dán đè xong nhớ lưu file và **Ctrl + Shift + R** (xóa cache) trên trình duyệt để kiểm tra lại Console nhé!
