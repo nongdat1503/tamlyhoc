@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ôn Tập Tâm Lý Học (PSY0001) - K67</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --primary-light: #eff6ff;
+            --success: #16a34a;
+            --success-bg: #dcfce7;
+            --danger: #dc2626;
+            --danger-bg: #fee2e2;
+            --warning: #d97706;
+            --warning-bg: #fef3c7;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+            padding: 1.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        header p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            background: var(--card);
+            padding: 0.75rem 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 0.6rem 1.2rem;
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .tab-btn:hover {
+            background: var(--primary-light);
+            border-color: var(--primary);
+        }
+
+        .tab-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 1.5rem auto;
+            padding: 0 1rem 3rem;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+            animation: fadeIn 0.25s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Search & Filter Bar */
+        .toolbar {
+            display: flex;
+            gap: 0.75rem;
+            margin-bottom: 1.25rem;
+            flex-wrap: wrap;
+        }
+
+        .search-input, .filter-select {
+            padding: 0.65rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            background: var(--card);
+        }
+
+        .search-input {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        /* Theory Styles */
+        .chapter-card {
+            background: var(--card);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            margin-bottom: 1.25rem;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        }
+
+        .chapter-header {
+            background: var(--primary-light);
+            padding: 1rem 1.25rem;
+            border-bottom: 1px solid var(--border);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chapter-header h2 {
+            font-size: 1.1rem;
+            color: var(--primary-dark);
+        }
+
+        .chapter-subtitle {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .chapter-body {
+            padding: 1.25rem;
+        }
+
+        .topic-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .topic-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .topic-title {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 0.75rem;
+            padding-left: 0.6rem;
+            border-left: 4px solid var(--primary);
+        }
+
+        .theory-item {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 0.85rem 1rem;
+            margin-bottom: 0.65rem;
+        }
+
+        .theory-item strong {
+            color: var(--primary-dark);
+        }
+
+        .kw-badge {
+            display: inline-block;
+            margin-top: 0.4rem;
+            background: var(--warning-bg);
+            color: #92400e;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.2rem 0.6rem;
+            border-radius: 6px;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 0.75rem 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            background: white;
+        }
+
+        th, td {
+            border: 1px solid var(--border);
+            padding: 0.65rem 0.8rem;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background: #f1f5f9;
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+        /* Quiz & Practice Card Styles */
+        .question-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+        }
+
+        .q-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .q-tag {
+            background: #e2e8f0;
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        .q-text {
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            color: #0f172a;
+        }
+
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .option-btn {
+            text-align: left;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: #ffffff;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: all 0.15s;
+            display: flex;
+            gap: 0.6rem;
+            align-items: flex-start;
+        }
+
+        .option-btn:hover:not(:disabled) {
+            background: var(--primary-light);
+            border-color: var(--primary);
+        }
+
+        .option-btn.selected {
+            background: var(--primary-light);
+            border-color: var(--primary);
+            font-weight: 600;
+        }
+
+        .option-btn.correct {
+            background: var(--success-bg) !important;
+            border-color: var(--success) !important;
+            color: #14532d;
+            font-weight: 600;
+        }
+
+        .option-btn.wrong {
+            background: var(--danger-bg) !important;
+            border-color: var(--danger) !important;
+            color: #7f1d1d;
+        }
+
+        .explanation-box {
+            margin-top: 0.9rem;
+            padding: 0.85rem 1rem;
+            background: #f0fdf4;
+            border-left: 4px solid var(--success);
+            border-radius: 6px;
+            font-size: 0.9rem;
+            display: none;
+        }
+
+        .explanation-box.show {
+            display: block;
+        }
+
+        /* Mock Exam Styles */
+        .exam-header-bar {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1rem 1.25rem;
+            margin-bottom: 1.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            position: sticky;
+            top: 58px;
+            z-index: 90;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        }
+
+        .timer-badge {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            background: var(--primary-light);
+            padding: 0.4rem 0.9rem;
+            border-radius: 8px;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.65rem 1.25rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-success {
+            background: var(--success);
+            color: white;
+            border: none;
+            padding: 0.65rem 1.25rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.95rem;
+        }
+
+        .result-banner {
+            background: linear-gradient(135deg, #065f46, #16a34a);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            display: none;
+        }
+
+        .result-banner.show {
+            display: block;
+        }
+
+        .result-score {
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 0.25rem 0;
+        }
+
+        .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
+            gap: 0.4rem;
+            background: var(--card);
+            padding: 1rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            margin-bottom: 1.25rem;
+        }
+
+        .palette-item {
+            height: 34px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            background: var(--bg);
+        }
+
+        .palette-item.answered {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .palette-item.res-correct {
+            background: var(--success);
+            color: white;
+            border-color: var(--success);
+        }
+
+        .palette-item.res-wrong {
+            background: var(--danger);
+            color: white;
+            border-color: var(--danger);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ÔN TẬP MÔN TÂM LÝ HỌC (PSY0001)</h1>
+    <p>Hệ thống Lý thuyết trọng tâm • Ngân hàng 90 câu trắc nghiệm • Đề thi thử 50 câu ngẫu nhiên</p>
+</header>
+
+<nav class="nav-tabs">
+    <button class="tab-btn active" onclick="switchTab('theory')">📖 1. Ôn Lý Thuyết</button>
+    <button class="tab-btn" onclick="switchTab('practice')">✍️ 2. Ôn Trắc Nghiệm (Có Lời Giải)</button>
+    <button class="tab-btn" onclick="switchTab('exam')">⏱️ 3. Thi Thử 50 Câu Ngẫu Nhiên</button>
+</nav>
+
+<div class="container">
+    <!-- PHẦN 1: LÝ THUYẾT -->
+    <section id="theory" class="section active">
+        <div class="toolbar">
+            <input type="text" id="theorySearch" class="search-input" placeholder="Tìm nhanh khái niệm, từ khóa (VD: Wundt, tâm thế, khí chất, Ebbinghaus...)" oninput="renderTheory()">
+            <select id="chapterFilter" class="filter-select" onchange="renderTheory()">
+                <option value="all">Tất cả các chương (Chương 1 - 5)</option>
+            </select>
+        </div>
+        <div id="theoryContainer"></div>
+    </section>
+
+    <!-- PHẦN 2: ÔN TẬP TRẮC NGHIỆM -->
+    <section id="practice" class="section">
+        <div class="toolbar">
+            <input type="text" id="practiceSearch" class="search-input" placeholder="Tìm câu hỏi theo nội dung..." oninput="renderPractice()">
+            <select id="sourceFilter" class="filter-select" onchange="renderPractice()">
+                <option value="all">Tất cả ngân hàng (90 câu)</option>
+                <option value="Bộ 1">Bộ 1: Đại cương & Lứa tuổi - Sư phạm (45 câu)</option>
+                <option value="Bộ 2">Bộ 2: Tổng hợp Tâm lý & Giáo dục (45 câu)</option>
+            </select>
+            <button class="btn-primary" onclick="resetPractice()">Làm lại từ đầu</button>
+        </div>
+        <div id="practiceStats" style="margin-bottom: 1rem; font-weight: 600; color: var(--primary-dark);"></div>
+        <div id="practiceContainer"></div>
+    </section>
+
+    <!-- PHẦN 3: THI THỬ 50 CÂU -->
+    <section id="exam" class="section">
+        <div class="exam-header-bar">
+            <div>
+                <strong>Đề thi thử ngẫu nhiên: 50 câu</strong>
+                <div style="font-size: 0.85rem; color: var(--text-muted);" id="examProgress">Đã làm: 0 / 50 câu</div>
+            </div>
+            <div class="timer-badge" id="examTimer">45:00</div>
+            <div style="display: flex; gap: 0.5rem;">
+                <button class="btn-primary" onclick="startNewExam()">🔄 Tạo đề mới</button>
+                <button class="btn-success" id="submitExamBtn" onclick="submitExam()">✅ Nộp bài</button>
+            </div>
+        </div>
+
+        <div id="examResultBanner" class="result-banner">
+            <div>KẾT QUẢ BÀI THI THỬ</div>
+            <div class="result-score" id="examScoreText">0.0 / 10 điểm</div>
+            <div id="examDetailText">Đúng 0/50 câu</div>
+        </div>
+
+        <div class="palette-grid" id="examPalette"></div>
+        <div id="examContainer"></div>
+    </section>
+</div>
+
+<!-- Nhúng 2 file dữ liệu tách rời -->
+<script src="data-ly-thuyet.js"></script>
+<script src="data-cau-hoi.js"></script>
+
+<script>
+    // ================= ĐIỀU HƯỚNG TAB =================
+    function switchTab(tabId) {
+        document.querySelectorAll('.section').forEach(el => el.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+        document.getElementById(tabId).classList.add('active');
+        event.currentTarget.classList.add('active');
+    }
+
+    // ================= PHẦN 1: RENDER LÝ THUYẾT =================
+    function initTheoryFilter() {
+        const select = document.getElementById('chapterFilter');
+        THEORY_DATA.forEach((chap, idx) => {
+            const opt = document.createElement('option');
+            opt.value = idx;
+            opt.textContent = `${chap.chapter}: ${chap.title}`;
+            select.appendChild(opt);
+        });
+    }
+
+    function renderTheory() {
+        const keyword = document.getElementById('theorySearch').value.toLowerCase().trim();
+        const selectedChap = document.getElementById('chapterFilter').value;
+        const container = document.getElementById('theoryContainer');
+        container.innerHTML = '';
+
+        THEORY_DATA.forEach((chap, chapIdx) => {
+            if (selectedChap !== 'all' && Number(selectedChap) !== chapIdx) return;
+
+            let chapHtml = '';
+            chap.sections.forEach(sec => {
+                let secHtml = '';
+                
+                // Render các mục lý thuyết dạng thẻ
+                if (sec.items) {
+                    sec.items.forEach(item => {
+                        const match = !keyword || 
+                            item.title.toLowerCase().includes(keyword) || 
+                            item.content.toLowerCase().includes(keyword) || 
+                            (item.keywords && item.keywords.toLowerCase().includes(keyword));
+                        if (match) {
+                            secHtml += `
+                                <div class="theory-item">
+                                    <strong>${item.title}:</strong> ${item.content}
+                                    ${item.keywords ? `<div><span class="kw-badge">🔑 KW: ${item.keywords}</span></div>` : ''}
+                                </div>
+                            `;
+                        }
+                    });
+                }
+
+                // Render bảng so sánh nếu có
+                if (sec.table) {
+                    const tableStr = JSON.stringify(sec.table).toLowerCase();
+                    if (!keyword || tableStr.includes(keyword) || sec.heading.toLowerCase().includes(keyword)) {
+                        let thead = '<tr>' + sec.table.headers.map(h => `<th>${h}</th>`).join('') + '</tr>';
+                        let tbody = sec.table.rows.map(row => 
+                            '<tr>' + row.map(cell => `<td>${cell}</td>`).join('') + '</tr>'
+                        ).join('');
+                        secHtml += `
+                            <div class="table-wrapper">
+                                <table>
+                                    <thead>${thead}</thead>
+                                    <tbody>${tbody}</tbody>
+                                </table>
+                            </div>
+                        `;
+                    }
+                }
+
+                if (secHtml) {
+                    chapHtml += `
+                        <div class="topic-group">
+                            <div class="topic-title">${sec.heading}</div>
+                            ${secHtml}
+                        </div>
+                    `;
+                }
+            });
+
+            if (chapHtml) {
+                container.innerHTML += `
+                    <div class="chapter-card">
+                        <div class="chapter-header">
+                            <div>
+                                <h2>${chap.chapter}: ${chap.title}</h2>
+                                <div class="chapter-subtitle">${chap.subtitle}</div>
+                            </div>
+                        </div>
+                        <div class="chapter-body">${chapHtml}</div>
+                    </div>
+                `;
+            }
+        });
+
+        if (!container.innerHTML) {
+            container.innerHTML = '<p style="text-align:center; color: var(--text-muted); padding: 2rem;">Không tìm thấy nội dung phù hợp với từ khóa.</p>';
+        }
+    }
+
+    // ================= PHẦN 2: ÔN TẬP TRẮC NGHIỆM =================
+    let practiceAnswers = {};
+
+    function renderPractice() {
+        const keyword = document.getElementById('practiceSearch').value.toLowerCase().trim();
+        const source = document.getElementById('sourceFilter').value;
+        const container = document.getElementById('practiceContainer');
+        container.innerHTML = '';
+
+        const filtered = QUESTIONS_DATA.filter(q => {
+            const matchSource = source === 'all' || q.source === source;
+            const matchText = !keyword || 
+                q.question.toLowerCase().includes(keyword) || 
+                q.options.some(o => o.toLowerCase().includes(keyword));
+            return matchSource && matchText;
+        });
+
+        updatePracticeStats();
+
+        filtered.forEach((q, idx) => {
+            const userChoice = practiceAnswers[q.id];
+            const isAnswered = userChoice !== undefined;
+            const letters = ['A', 'B', 'C', 'D'];
+
+            let optionsHtml = q.options.map((opt, optIdx) => {
+                let cls = 'option-btn';
+                if (isAnswered) {
+                    if (optIdx === q.answer) cls += ' correct';
+                    else if (optIdx === userChoice) cls += ' wrong';
+                }
+                return `
+                    <button class="${cls}" ${isAnswered ? 'disabled' : ''} onclick="selectPracticeAnswer(${q.id}, ${optIdx})">
+                        <span><strong>${letters[optIdx]}.</strong></span>
+                        <span>${opt}</span>
+                    </button>
+                `;
+            }).join('');
+
+            container.innerHTML += `
+                <div class="question-card">
+                    <div class="q-meta">
+                        <span class="q-tag">${q.source} • Câu #${q.id}</span>
+                        <span>${isAnswered ? (userChoice === q.answer ? '✅ Chính xác' : '❌ Chưa đúng') : 'Chưa trả lời'}</span>
+                    </div>
+                    <div class="q-text">Câu ${idx + 1}: ${q.question}</div>
+                    <div class="options-list">${optionsHtml}</div>
+                    <div class="explanation-box ${isAnswered ? 'show' : ''}">
+                        <strong>💡 Đáp án đúng: ${letters[q.answer]}</strong><br>
+                        <strong>Giải thích:</strong> ${q.explanation}
+                    </div>
+                </div>
+            `;
+        });
+    }
+
+    function selectPracticeAnswer(qId, optIdx) {
+        practiceAnswers[qId] = optIdx;
+        renderPractice();
+    }
+
+    function resetPractice() {
+        practiceAnswers = {};
+        renderPractice();
+    }
+
+    function updatePracticeStats() {
+        const totalAnswered = Object.keys(practiceAnswers).length;
+        let correctCount = 0;
+        for (const [qId, choice] of Object.entries(practiceAnswers)) {
+            const q = QUESTIONS_DATA.find(item => item.id === Number(qId));
+            if (q && q.answer === choice) correctCount++;
+        }
+        document.getElementById('practiceStats').textContent = 
+            `Tiến độ ôn tập: Đã làm ${totalAnswered}/${QUESTIONS_DATA.length} câu | Trả lời đúng: ${correctCount} câu`;
+    }
+
+    // ================= PHẦN 3: THI THỬ 50 CÂU NGẪU NHIÊN =================
+    let examQuestions = [];
+    let examUserAnswers = {};
+    let examSubmitted = false;
+    let timerInterval = null;
+    let timeLeft = 45 * 60; // 45 phút
+
+    function shuffleArray(arr) {
+        const copy = [...arr];
+        for (let i = copy.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+    }
+
+    function startNewExam() {
+        clearInterval(timerInterval);
+        examSubmitted = false;
+        examUserAnswers = {};
+        timeLeft = 45 * 60;
+        document.getElementById('examResultBanner').classList.remove('show');
+        document.getElementById('submitExamBtn').style.display = 'inline-block';
+
+        // Xáo trộn câu hỏi và lấy 50 câu, đồng thời xáo trộn cả thứ tự 4 đáp án A, B, C, D
+        const picked = shuffleArray(QUESTIONS_DATA).slice(0, 50);
+        examQuestions = picked.map(q => {
+            const indexedOpts = q.options.map((text, i) => ({ text, isCorrect: i === q.answer }));
+            const shuffledOpts = shuffleArray(indexedOpts);
+            return {
+                ...q,
+                shuffledOptions: shuffledOpts.map(o => o.text),
+                shuffledAnswer: shuffledOpts.findIndex(o => o.isCorrect)
+            };
+        });
+
+        renderExam();
+        startTimer();
+    }
+
+    function startTimer() {
+        updateTimerDisplay();
+        timerInterval = setInterval(() => {
+            timeLeft--;
+            updateTimerDisplay();
+            if (timeLeft <= 0) {
+                clearInterval(timerInterval);
+                submitExam(true);
+            }
+        }, 1000);
+    }
+
+    function updateTimerDisplay() {
+        const m = Math.floor(timeLeft / 60).toString().padStart(2, '0');
+        const s = (timeLeft % 60).toString().padStart(2, '0');
+        document.getElementById('examTimer').textContent = `${m}:${s}`;
+    }
+
+    function renderExam() {
+        const container = document.getElementById('examContainer');
+        const palette = document.getElementById('examPalette');
+        const letters = ['A', 'B', 'C', 'D'];
+
+        // Render bảng điều hướng câu hỏi (Palette)
+        palette.innerHTML = examQuestions.map((q, idx) => {
+            let cls = 'palette-item';
+            const ans = examUserAnswers[idx];
+            if (!examSubmitted) {
+                if (ans !== undefined) cls += ' answered';
+            } else {
+                if (ans === q.shuffledAnswer) cls += ' res-correct';
+                else cls += ' res-wrong';
+            }
+            return `<div class="${cls}" onclick="scrollToExamQ(${idx})">${idx + 1}</div>`;
+        }).join('');
+
+        document.getElementById('examProgress').textContent = 
+            `Đã làm: ${Object.keys(examUserAnswers).length} / 50 câu`;
+
+        // Render danh sách 50 câu hỏi
+        container.innerHTML = examQuestions.map((q, idx) => {
+            const userChoice = examUserAnswers[idx];
+            let optionsHtml = q.shuffledOptions.map((opt, optIdx) => {
+                let cls = 'option-btn';
+                if (!examSubmitted) {
+                    if (userChoice === optIdx) cls += ' selected';
+                } else {
+                    if (optIdx === q.shuffledAnswer) cls += ' correct';
+                    else if (optIdx === userChoice) cls += ' wrong';
+                }
+                return `
+                    <button class="${cls}" ${examSubmitted ? 'disabled' : ''} onclick="chooseExamOption(${idx}, ${optIdx})">
+                        <span><strong>${letters[optIdx]}.</strong></span>
+                        <span>${opt}</span>
+                    </button>
+                `;
+            }).join('');
+
+            return `
+                <div class="question-card" id="exam-q-${idx}">
+                    <div class="q-meta">
+                        <span class="q-tag">Câu ${idx + 1} / 50</span>
+                        <span>Nguồn: ${q.source}</span>
+                    </div>
+                    <div class="q-text">${q.question}</div>
+                    <div class="options-list">${optionsHtml}</div>
+                    <div class="explanation-box ${examSubmitted ? 'show' : ''}">
+                        <strong>💡 Đáp án đúng: ${letters[q.shuffledAnswer]}</strong><br>
+                        <strong>Giải thích:</strong> ${q.explanation}
+                    </div>
+                </div>
+            `;
+        }).join('');
+    }
+
+    function chooseExamOption(qIdx, optIdx) {
+        if (examSubmitted) return;
+        examUserAnswers[qIdx] = optIdx;
+        renderExam();
+    }
+
+    function scrollToExamQ(idx) {
+        const el = document.getElementById(`exam-q-${idx}`);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function submitExam(auto = false) {
+        if (examSubmitted) return;
+        if (!auto) {
+            const answeredCount = Object.keys(examUserAnswers).length;
+            if (!confirm(`Bạn đã làm ${answeredCount}/50 câu. Bạn có chắc chắn muốn nộp bài không?`)) {
+                return;
+            }
+        }
+
+        clearInterval(timerInterval);
+        examSubmitted = true;
+        document.getElementById('submitExamBtn').style.display = 'none';
+
+        let correct = 0;
+        examQuestions.forEach((q, idx) => {
+            if (examUserAnswers[idx] === q.shuffledAnswer) correct++;
+        });
+
+        const score = ((correct / 50) * 10).toFixed(2);
+        document.getElementById('examScoreText').textContent = `${score} / 10 điểm`;
+        document.getElementById('examDetailText').textContent = `Số câu trả lời đúng: ${correct} / 50 câu`;
+        document.getElementById('examResultBanner').classList.add('show');
+
+        renderExam();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Khởi tạo ứng dụng
+    window.onload = function() {
+        initTheoryFilter();
+        renderTheory();
+        renderPractice();
+        startNewExam();
+    };
+</script>
+</body>
+</html>
