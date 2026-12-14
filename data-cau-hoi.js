@@ -665,3 +665,589 @@ const QUESTIONS_DATA = [
         answer: 2,
         explanation: "Thuyết hội tụ hai yếu tố (W. Stern) xem di truyền giữ vai trò quyết định chủ yếu, còn môi trường chỉ là điều kiện hiện thực hóa các yếu tố có sẵn."
     }
+
+    {
+        id: 52,
+        source: "Bộ 2",
+        question: "Căn cứ vào thời gian tồn tại và vị trí tương đối trong nhân cách, hiện tượng tâm lí được chia thành những loại nào?",
+        options: [
+            "Cảm giác, tri giác và tư duy.",
+            "Nhận thức cảm tính, nhận thức lí tính và ý chí.",
+            "Ý thức, vô thức và tự ý thức.",
+            "Quá trình tâm lí, trạng thái tâm lí và thuộc tính tâm lí."
+        ],
+        answer: 3,
+        explanation: "Dựa trên thời gian tồn tại và vị trí tương đối trong nhân cách, hiện tượng tâm lí chia thành 3 nhóm theo độ bền vững tăng dần: Quá trình tâm lí, Trạng thái tâm lí và Thuộc tính tâm lí."
+    },
+    {
+        id: 53,
+        source: "Bộ 2",
+        question: "Để giúp học sinh hình thành khái niệm khoa học chuẩn xác, giáo viên cần tổ chức cho các em thực hiện tốt các thao tác tư duy nào?",
+        options: [
+            "Tăng cường các hình thức tưởng tượng tích cực, mơ mộng và liên tưởng ngẫu nhiên.",
+            "Phân tích, tổng hợp, trừu tượng hóa và khái quát hóa những thuộc tính bản chất của đối tượng.",
+            "Ghi nhớ máy móc các định nghĩa trong sách giáo khoa và thuộc lòng các bài giải mẫu.",
+            "Quan sát các biểu tượng bên ngoài của sự vật hiện tượng mà không cần so sánh hay tổng hợp thông tin."
+        ],
+        answer: 1,
+        explanation: "Hình thành khái niệm khoa học đòi hỏi phải gạt bỏ dấu hiệu bề ngoài, giữ lại dấu hiệu bản chất thông qua phân tích, tổng hợp, trừu tượng hóa và khái quát hóa."
+    },
+    {
+        id: 54,
+        source: "Bộ 2",
+        question: "Xuất phát từ đặc điểm tính chủ thể của tâm lí người, nhà giáo dục cần tuân thủ yêu cầu nào trong quá trình giảng dạy?",
+        options: [
+            "Các đặc điểm tâm sinh lí cá biệt của cá nhân là không quan trọng.",
+            "Đánh giá học sinh qua điểm số học thuộc lòng.",
+            "Áp dụng nguyên tắc sát đối tượng, tôn trọng học sinh.",
+            "Áp dụng một phương pháp chung cho mọi học sinh."
+        ],
+        answer: 2,
+        explanation: "Tâm lí người mang tính chủ thể nên cùng một tác động giáo dục nhưng mỗi học sinh có phản ứng khác nhau; nhà giáo dục cần hiểu rõ từng cá nhân và tôn trọng sự khác biệt."
+    },
+    {
+        id: 55,
+        source: "Bộ 2",
+        question: "Một học sinh lớp 7 có chiều cao tăng vọt nhưng thường xuyên lóng ngóng, hay làm rơi vỡ đồ dùng học tập và dễ mệt mỏi khi lao động nặng. Hiện tượng này được giải thích bởi đặc điểm sinh lý nào?",
+        options: [
+            "Tuyến sinh dục ngừng hoạt động tạm thời gây ra sự rối loạn chức năng điều khiển của tiểu não.",
+            "Quá trình ức chế trên vỏ não diễn ra quá mạnh làm kìm hãm sự phối hợp vận động của các chi.",
+            "Sự cốt hóa hoàn toàn của hệ xương khiến cơ thể mất đi tính linh hoạt trong các thao tác vận động.",
+            "Hệ xương phát triển nhanh nhưng không cân đối với hệ cơ và hệ tim mạch phát triển chậm hơn."
+        ],
+        answer: 3,
+        explanation: "Ở đầu tuổi thiếu niên (lớp 7), xương dài ra nhanh làm thay đổi tỉ lệ cơ thể trong khi hệ cơ và hệ tim mạch phát triển chậm hơn, gây vụng về vận động và mau mệt."
+    },
+    {
+        id: 56,
+        source: "Bộ 2",
+        question: "Cấu trúc tâm lí của tính cách bao gồm hệ thống nào dưới đây?",
+        options: [
+            "Hệ thống cường độ, nhịp độ của các hoạt động tâm lý và sắc thái hành vi bẩm sinh của cá nhân.",
+            "Hệ thống thái độ đối với hiện thực và hệ thống hành vi, cử chỉ, cách nói năng tương ứng.",
+            "Hệ thống các phản xạ không điều kiện và có điều kiện bẩm sinh.",
+            "Hệ thống tốc độ thần kinh hưng phấn và ức chế ở hệ thần kinh trung ương."
+        ],
+        answer: 1,
+        explanation: "Tính cách là sự thống nhất giữa hệ thống thái độ đối với hiện thực và hệ thống hành vi, cử chỉ, cách nói năng tương ứng."
+    },
+    {
+        id: 57,
+        source: "Bộ 2",
+        question: "Luận điểm nào sau đây phản ánh đúng quan điểm của Thuyết hội tụ hai yếu tố về sự phát triển tâm lý trẻ em?",
+        options: [
+            "Giáo dục giữ vai trò chủ đạo, định hướng và dẫn dắt sự phát triển của cả di truyền lẫn môi trường.",
+            "Hoạt động tích cực của cá nhân là yếu tố quyết định trực tiếp sự hình thành các thuộc tính tâm lý.",
+            "Di truyền giữ vai trò chủ yếu, còn môi trường là điều kiện biến yếu tố có sẵn thành hiện thực.",
+            "Môi trường quyết định trực tiếp nhân cách, còn di truyền chỉ đóng vai trò là chất xúc tác phụ trợ."
+        ],
+        answer: 2,
+        explanation: "Thuyết hội tụ hai yếu tố (W. Stern) xem di truyền giữ vai trò quyết định chủ yếu, còn môi trường chỉ là điều kiện hiện thực hóa các yếu tố có sẵn."
+    },
+    {
+        id: 58,
+        source: "Bộ 2",
+        question: "Để xây dựng uy tín chân chính trước học sinh và phụ huynh, người giáo viên trẻ cần tập trung rèn luyện nhóm yếu tố nào sau đây?",
+        options: [
+            "Chỉ tập trung nâng cao trình độ chuyên môn sâu mà không cần quan tâm đến đời sống tình cảm của học sinh.",
+            "Sử dụng biện pháp trấn áp nghiêm khắc để học sinh luôn nể sợ và tuyệt đối phục tùng mọi mệnh lệnh.",
+            "Tận tụy với nghề, đối xử công bằng, không ngừng trau dồi chuyên môn và giữ tác phong mô phạm.",
+            "Tạo mối quan hệ thân mật, xuề xòa như bạn bè cùng trang lứa để xóa nhòa khoảng cách thầy trò."
+        ],
+        answer: 2,
+        explanation: "Uy tín chân chính của giáo viên hình thành từ sự thống nhất giữa năng lực chuyên môn vững vàng và phẩm chất nhân cách mẫu mực."
+    },
+    {
+        id: 59,
+        source: "Bộ 2",
+        question: "Để rèn luyện và phát triển tư duy khoa học cho học sinh THCS trong quá trình dạy học, giáo viên cần ưu tiên thực hiện biện pháp sư phạm nào?",
+        options: [
+            "Giảm bớt các bài tập đòi hỏi phân tích phức tạp để tránh gây căng thẳng cho hệ thần kinh của các em.",
+            "Khuyến khích học sinh lập luận, tự chứng minh vấn đề và vận dụng tri thức giải quyết tình huống mới.",
+            "Yêu cầu học sinh học thuộc lòng nguyên văn các định nghĩa trong sách giáo khoa để đảm bảo tính chính xác.",
+            "Chỉ sử dụng các phương tiện trực quan sinh động vì tư duy của thiếu niên chưa có khả năng khái quát hóa."
+        ],
+        answer: 1,
+        explanation: "Học sinh THCS có tư duy trừu tượng – logic phát triển mạnh, thích lập luận độc lập nên cần được rèn luyện qua phân tích, chứng minh và giải quyết vấn đề."
+    },
+    {
+        id: 60,
+        source: "Bộ 2",
+        question: "Hiện tượng tâm lý dưới ngưỡng ý thức phản ánh trạng thái nội tại luôn ở tư thế sẵn sàng đón nhận, tiếp nhận một tác động nhất định, qua đó định hướng và ảnh hưởng trực tiếp đến tính linh hoạt cũng như tính ổn định của hoạt động gọi là gì?",
+        options: [
+            "Bản năng.",
+            "Tâm thế.",
+            "Kỹ xảo.",
+            "Thói quen."
+        ],
+        answer: 1,
+        explanation: "Tâm thế (D.N. Uznadze) là trạng thái tâm lý tiềm ẩn dưới ngưỡng ý thức, biểu hiện sự sẵn sàng của chủ thể hướng tới một đối tượng hoặc phương thức hành động."
+    },
+    {
+        id: 61,
+        source: "Bộ 2",
+        question: "Các nhà kỹ thuật thiết kế máy bay dựa trên mô phỏng hình dáng và cơ chế bay của các loài chim. Đây là ứng dụng cách sáng tạo nào trong tưởng tượng?",
+        options: [
+            "Chắp ghép.",
+            "Nhấn mạnh.",
+            "Thay đổi kích thước.",
+            "Loại suy."
+        ],
+        answer: 3,
+        explanation: "Loại suy (tương tự hóa) là cách tạo ra hình ảnh mới dựa trên sự mô phỏng, bắt chước cấu tạo hoặc nguyên lý hoạt động có thật trong tự nhiên."
+    },
+    {
+        id: 62,
+        source: "Bộ 2",
+        question: "Một học sinh rất chăm chỉ học tập nhưng luôn rơi vào trạng thái lo âu, căng thẳng tột độ trước mỗi kỳ thi vì sợ không đạt được danh hiệu học sinh giỏi để làm hài lòng cha mẹ. Hiện tượng này phản ánh điều gì?",
+        options: [
+            "Học sinh bị chi phối bởi động cơ quan hệ xã hội nên chứa đựng xung đột nội tâm và căng thẳng tâm lý.",
+            "Hoạt động học tập của học sinh đang diễn ra theo phương thức học ngẫu nhiên trong đời sống.",
+            "Học sinh đang được thúc đẩy bởi động cơ hoàn thiện tri thức nên có tinh thần trách nhiệm rất cao.",
+            "Học sinh thiếu năng lực tư duy logic nên không thể tự tin vào kết quả học tập của bản thân mình."
+        ],
+        answer: 0,
+        explanation: "Học vì danh hiệu, điểm số để làm hài lòng cha mẹ thuộc động cơ quan hệ xã hội (bên ngoài), dễ tạo áp lực, xung đột nội tâm và lo âu."
+    },
+    {
+        id: 63,
+        source: "Bộ 2",
+        question: "Một học sinh lớp 11 thường xuyên có thái độ tự cao, coi thường bạn bè xung quanh, nhưng đôi khi lại rơi vào trạng thái tự ti, phê phán gay gắt những khuyết điểm nhỏ của bản thân. Đặc điểm tự ý thức nào của học sinh THPT giải thích hiện tượng này?",
+        options: [
+            "Học sinh THPT hoàn toàn phụ thuộc vào nhận xét của người khác nên không có tiêu chuẩn tự đánh giá.",
+            "Sự phát triển tự ý thức ở lứa tuổi này diễn ra thụ động, thiếu tính độc lập trong phân tích bản thân.",
+            "Học sinh THPT thường có xu hướng cường điệu hóa khi tự đánh giá ưu điểm hoặc nhược điểm của mình.",
+            "Khả năng tự ý thức của học sinh THPT mới chỉ dừng lại ở việc nhận thức hình ảnh thể chất bên ngoài."
+        ],
+        answer: 2,
+        explanation: "Tự ý thức của học sinh THPT phát triển mạnh nhưng dễ mang tính cực đoan, thổi phồng ưu điểm (tự cao) hoặc phóng đại khuyết điểm (tự ti)."
+    },
+    {
+        id: 64,
+        source: "Bộ 2",
+        question: "Nhà sư phạm Đức Đictécvec từng nhận xét: \"Người thầy giáo tồi là người thầy giáo mang chân lý đến sẵn; còn người thầy giáo giỏi là người biết dạy học sinh đi tìm chân lý\". Nhận xét này nhấn mạnh đặc điểm nào của lao động sư phạm?",
+        options: [
+            "Tính nghiêm túc không cho phép tạo ra thứ phẩm trong giáo dục.",
+            "Tính khoa học và chính xác tuyệt đối của tri thức truyền đạt.",
+            "Tính sáng tạo cao trong việc tổ chức hoạt động nhận thức cho học sinh.",
+            "Tính kế tục và luận chứng chặt chẽ trong ngôn ngữ giảng dạy."
+        ],
+        answer: 2,
+        explanation: "Lao động sư phạm đòi hỏi tính sáng tạo cao trong việc thiết kế tình huống, tổ chức và dẫn dắt học sinh tự lực chiếm lĩnh tri thức."
+    },
+    {
+        id: 65,
+        source: "Bộ 2",
+        question: "Sự quên diễn ra theo quy luật nào?",
+        options: [
+            "Tốc độ quên không đều, chỉ quên vào thời điểm đêm tối khi ngủ.",
+            "Tốc độ quên không đều: ban đầu không quên, sau một thời gian dài mới bắt đầu quên nhanh.",
+            "Tốc độ quên không đều: lúc đầu quên rất nhanh và nhiều, sau đó tốc độ quên giảm dần.",
+            "Tốc độ quên diễn ra đều đặn theo từng giờ, tốc độ quên ở những người khác nhau là giống nhau."
+        ],
+        answer: 2,
+        explanation: "Theo đường cong quên của Ebbinghaus, tốc độ quên không đều: ngay sau khi ghi nhớ quên rất nhanh và nhiều, về sau tốc độ quên giảm dần."
+    },
+    {
+        id: 66,
+        source: "Bộ 2",
+        question: "Nét chủ yếu và mang tính quyết định nhất trong sự phát triển nhân cách của lứa tuổi học sinh THPT (đầu tuổi thanh niên) là gì?",
+        options: [
+            "Sự nảy sinh cảm giác mình đã là người lớn và xu hướng chống đối người lớn.",
+            "Sự hình thành thế giới quan hoàn chỉnh với tư cách một hệ thống quan điểm riêng.",
+            "Sự chuyển biến hoạt động nhận thức từ tính không chủ định sang tính có chủ định.",
+            "Sự phát triển mạnh mẽ nhưng mất cân đối giữa hệ xương và hệ cơ bắp trong cơ thể."
+        ],
+        answer: 1,
+        explanation: "Sự hình thành thế giới quan khoa học hoàn chỉnh là nét cấu tạo tâm lý mới trung tâm và quyết định nhất trong nhân cách học sinh THPT."
+    },
+    {
+        id: 67,
+        source: "Bộ 2",
+        question: "Để khơi dậy động cơ hoàn thiện tri thức cho học sinh trong dạy học, giáo viên nên áp dụng biện pháp sư phạm nào sau đây?",
+        options: [
+            "Nhấn mạnh trách nhiệm phải đạt điểm cao để làm đẹp lòng cha mẹ và giữ vững danh dự của gia đình.",
+            "Áp dụng chế độ thưởng vật chất và trừ điểm thi đua nghiêm ngặt đối với mọi bài kiểm tra trên lớp.",
+            "Tổ chức các nhiệm vụ học tập mang tính khám phá, gắn với thực tiễn để kích thích hứng thú nhận thức.",
+            "Công khai bảng xếp hạng điểm số hàng tuần để tạo áp lực cạnh tranh giữa các thành viên trong lớp."
+        ],
+        answer: 2,
+        explanation: "Động cơ hoàn thiện tri thức bắt nguồn từ nhu cầu hiểu biết và hứng thú nội tại đối với nội dung tri thức và hoạt động khám phá."
+    },
+    {
+        id: 68,
+        source: "Bộ 2",
+        question: "Tổ hợp những thuộc tính tâm lý độc đáo của cá nhân phù hợp với yêu cầu của một hoạt động nhất định và đảm bảo cho hoạt động đó đạt kết quả được gọi là gì?",
+        options: [
+            "Năng khiếu.",
+            "Thiên tài.",
+            "Tài năng.",
+            "Năng lực."
+        ],
+        answer: 3,
+        explanation: "Đây là định nghĩa chuẩn của Năng lực trong tâm lý học đại cương."
+    },
+    {
+        id: 69,
+        source: "Bộ 2",
+        question: "Hiện tượng người mẹ vừa giận vừa thương khi con mắc lỗi thể hiện quy luật nào của tình cảm?",
+        options: [
+            "Quy luật pha trộn.",
+            "Quy luật di chuyển.",
+            "Quy luật thích ứng.",
+            "Quy luật lây lan."
+        ],
+        answer: 0,
+        explanation: "Quy luật pha trộn cho phép hai tình cảm đối cực nhau (giận và thương) cùng tồn tại đồng thời ở một chủ thể đối với cùng một đối tượng."
+    },
+    {
+        id: 70,
+        source: "Bộ 2",
+        question: "Trạng thái cảm xúc có cường độ rất mạnh, xảy ra trong thời gian ngắn và làm con người không làm chủ được bản thân gọi là gì?",
+        options: [
+            "Xúc động.",
+            "Tình cảm.",
+            "Stress.",
+            "Tâm trạng."
+        ],
+        answer: 0,
+        explanation: "Xúc động là dạng xúc cảm có cường độ rất mạnh, diễn ra trong thời gian ngắn, khiến con người mất khả năng tự chủ tạm thời."
+    },
+    {
+        id: 71,
+        source: "Bộ 2",
+        question: "Thao tác tư duy nào dùng trí óc để gạt bỏ những mặt, thuộc tính thứ yếu và chỉ giữ lại thuộc tính bản chất?",
+        options: [
+            "Phân tích.",
+            "So sánh.",
+            "Khái quát hóa.",
+            "Trừu tượng hóa."
+        ],
+        answer: 3,
+        explanation: "Trừu tượng hóa là thao tác tách bỏ các thuộc tính thứ yếu, không cần thiết để chỉ giữ lại thuộc tính bản chất phục vụ cho tư duy."
+    },
+    {
+        id: 72,
+        source: "Bộ 2",
+        question: "Theo quan điểm sư phạm, loại động cơ học tập nào được đánh giá là tối ưu và không chứa đựng xung đột nội tâm?",
+        options: [
+            "Động cơ hoàn thiện tri thức xuất phát từ lòng khao khát mở rộng hiểu biết và say mê nhiệm vụ học tập.",
+            "Động cơ hiếu danh nhằm khẳng định vị thế vượt trội và sự khâm phục của bạn bè cùng trang lứa.",
+            "Động cơ quan hệ xã hội xuất phát từ mong muốn nhận được phần thưởng hoặc lời khen từ cha mẹ.",
+            "Động cơ tránh né hình phạt và áp lực thi đua từ quy định kỷ luật của nhà trường và tập thể lớp."
+        ],
+        answer: 0,
+        explanation: "Động cơ hoàn thiện tri thức gắn trực tiếp với mục đích chiếm lĩnh tri thức nên mang tính tự giác cao và không gây xung đột nội tâm."
+    },
+    {
+        id: 73,
+        source: "Bộ 2",
+        question: "Thái độ đặc biệt của cá nhân đối với đối tượng vừa có ý nghĩa đối với cuộc sống vừa có khả năng mang lại khoái cảm gọi là gì?",
+        options: [
+            "Thế giới quan.",
+            "Nhu cầu.",
+            "Lí tưởng.",
+            "Hứng thú."
+        ],
+        answer: 3,
+        explanation: "Định nghĩa chuẩn của Hứng thú trong cấu trúc xu hướng nhân cách."
+    },
+    {
+        id: 74,
+        source: "Bộ 2",
+        question: "Một học sinh rất thích học môn Toán, thường xuyên chủ động tìm kiếm các bài toán khó để giải và luôn cảm thấy sung sướng, hào hứng mỗi khi tìm ra đáp án. Yếu tố thuộc xu hướng nhân cách nào đóng vai trò chính trong hành vi của học sinh này?",
+        options: [
+            "Lý tưởng sống.",
+            "Thế giới quan.",
+            "Hứng thú.",
+            "Nhu cầu vật chất."
+        ],
+        answer: 2,
+        explanation: "Sự yêu thích, chủ động tìm tòi và cảm giác hào hứng, sung sướng khi giải toán thể hiện rõ nét hứng thú nhận thức."
+    },
+    {
+        id: 75,
+        source: "Bộ 2",
+        question: "Tư duy chỉ nảy sinh khi con người gặp phải hoàn cảnh nào?",
+        options: [
+            "Tình huống (hoàn cảnh) có vấn đề.",
+            "Khi con người thực hiện các hoạt động quen thuộc, lặp đi lặp lại theo thói quen hằng ngày.",
+            "Khi xuất hiện các kích thích mới lạ tác động trực tiếp vượt qua ngưỡng cảm giác.",
+            "Hoàn cảnh đòi hỏi phải tái hiện lại các kinh nghiệm, biểu tượng cũ đã được lưu giữ trong trí nhớ."
+        ],
+        answer: 0,
+        explanation: "Tư duy chỉ nảy sinh khi xuất hiện tình huống có vấn đề — hoàn cảnh chứa mâu thuẫn mà vốn kinh nghiệm cũ không giải quyết ngay được."
+    },
+    {
+        id: 76,
+        source: "Bộ 2",
+        question: "Quá trình tác động qua lại giữa các hệ thống làm để lại dấu vết ở cả hệ thống tác động và hệ thống chịu tác động được gọi là gì?",
+        options: [
+            "Phản ánh.",
+            "Tư duy.",
+            "Cảm giác.",
+            "Tri giác."
+        ],
+        answer: 0,
+        explanation: "Phản ánh là thuộc tính chung của vật chất, biểu hiện ở sự tác động qua lại giữa các hệ thống và để lại dấu vết ở cả hai phía."
+    },
+    {
+        id: 77,
+        source: "Bộ 2",
+        question: "Kiểu khí chất nào có đặc điểm trầm tĩnh, nhẫn nại, làm việc chắc chắn, khó thích nghi ngay với môi trường mới?",
+        options: [
+            "Bình thản.",
+            "Nóng nảy.",
+            "Ưu tư.",
+            "Hăng hái."
+        ],
+        answer: 0,
+        explanation: "Người khí chất bình thản (kiểu thần kinh mạnh, cân bằng, không linh hoạt) thường trầm tĩnh, kiên trì, chắc chắn nhưng thích nghi chậm."
+    },
+    {
+        id: 78,
+        source: "Bộ 2",
+        question: "Một giáo viên có kiến thức chuyên môn rất uyên thâm nhưng bài giảng thường khô khan, khó hiểu vì thầy chỉ đọc lại nguyên văn tài liệu chuyên ngành mà không biết điều chỉnh cho phù hợp với trình độ học sinh. Giáo viên này đang hạn chế ở năng lực nào?",
+        options: [
+            "Năng lực vạch dự án phát triển nhân cách.",
+            "Năng lực chế biến tài liệu học tập.",
+            "Năng lực tổ chức các hoạt động xã hội.",
+            "Năng lực hiểu biết tri thức chuyên môn."
+        ],
+        answer: 1,
+        explanation: "Năng lực chế biến tài liệu học tập là khả năng gia công kiến thức khoa học thành bài giảng vừa sức, sinh động và dễ hiểu với học sinh."
+    },
+    {
+        id: 79,
+        source: "Bộ 2",
+        question: "Quy luật tình cảm nào thể hiện qua câu tục ngữ \"Gần thường xa thương\"?",
+        options: [
+            "Quy luật tương phản.",
+            "Quy luật pha trộn.",
+            "Quy luật thích ứng.",
+            "Quy luật lây lan."
+        ],
+        answer: 2,
+        explanation: "Quy luật thích ứng: tình cảm lặp lại đơn điệu dễ bị lắng xuống (gần thường), còn khi xa cách cảm xúc lại trỗi dậy mạnh hơn (xa thương)."
+    },
+    {
+        id: 80,
+        source: "Bộ 2",
+        question: "Một học sinh lớp 8 hiểu rõ định nghĩa khoa học về lớp thú, nhưng trong bài kiểm tra vẫn xếp cá voi vào nhóm loài cá. Hiện tượng này phản ánh đặc điểm nào của tư duy lứa tuổi thiếu niên?",
+        options: [
+            "Tính phê phán của tư duy phát triển quá mức khiến học sinh phủ nhận các quy luật phân loại khoa học.",
+            "Các em nắm được dấu hiệu bản chất của khái niệm nhưng chưa biết phân biệt trong mọi trường hợp cụ thể.",
+            "Tư duy hình tượng cụ thể đã biến mất hoàn toàn, nhường chỗ cho tư duy trừu tượng thuần túy.",
+            "Trí nhớ máy móc chiếm ưu thế tuyệt đối nên học sinh chỉ ghi nhớ tên gọi bề ngoài của sự vật."
+        ],
+        answer: 1,
+        explanation: "Tư duy trừu tượng của thiếu niên đang hình thành nên đôi khi vẫn bị chi phối bởi dấu hiệu trực quan bề ngoài (cá voi sống dưới nước, giống cá)."
+    },
+    {
+        id: 81,
+        source: "Bộ 2",
+        question: "Nguồn gốc của hiện tượng tâm lí người là:",
+        options: [
+            "điều kiện địa lí tự nhiên, trong đó các mối quan hệ tự nhiên là cái quyết định.",
+            "thế giới khách quan, trong đó các mối quan hệ xã hội là cái quyết định.",
+            "sản phẩm tinh thần thuần túy do bộ não tự tiết ra, trong đó bộ não là cái quyết định.",
+            "trạng thái sinh lí di truyền của hệ thần kinh, trong đó các mối quan hệ di truyền là cái quyết định."
+        ],
+        answer: 1,
+        explanation: "Tâm lí người có nguồn gốc từ thế giới khách quan, trong đó các mối quan hệ xã hội – lịch sử giữ vai trò quyết định bản chất."
+    },
+    {
+        id: 82,
+        source: "Bộ 2",
+        question: "Những thái độ cảm xúc ổn định của con người đối với hiện thực, phản ánh ý nghĩa của chúng trong mối liên hệ với nhu cầu và động cơ của họ, là định nghĩa của:",
+        options: [
+            "Xúc động.",
+            "Tâm trạng.",
+            "Xúc cảm.",
+            "Tình cảm."
+        ],
+        answer: 3,
+        explanation: "Tình cảm là những thái độ cảm xúc mang tính ổn định, khái quát và bền vững của con người đối với hiện thực."
+    },
+    {
+        id: 83,
+        source: "Bộ 2",
+        question: "Nhằm hạn chế tác động tiêu cực từ các nhóm, hội tự phát ngoài nhà trường đối với học sinh THPT, nhà trường và giáo viên cần thực hiện giải pháp nào sau đây?",
+        options: [
+            "Tổ chức các hoạt động tập thể trong nhà trường phong phú, sinh động để thu hút tính tích cực của các em.",
+            "Yêu cầu phụ huynh giám sát toàn bộ thời gian rảnh rỗi của học sinh tại nhà sau giờ học chính khóa.",
+            "Chia tách các nhóm bạn thân trong lớp thành nhiều tổ khác nhau để phá vỡ sự liên kết giữa các em.",
+            "Ban hành nội quy cấm học sinh tham gia bất kỳ hoạt động giao lưu nào ngoài phạm vi lớp học."
+        ],
+        answer: 0,
+        explanation: "Tạo sân chơi và hoạt động tập thể lành mạnh đáp ứng nhu cầu giao lưu, khẳng định mình của học sinh THPT, hạn chế sức hút của nhóm tự phát."
+    },
+    {
+        id: 84,
+        source: "Bộ 2",
+        question: "Để giúp người học nâng cao tinh thần tự giác và phát triển năng lực tự ý thức trong quá trình học tập, phương pháp nào sau đây là phù hợp nhất?",
+        options: [
+            "Yêu cầu người học ghi nhớ máy móc các đáp án mẫu mà không cần phân tích bản chất logic.",
+            "Hạn chế việc cho người học tự phân tích những lỗi sai mà mình đã gặp phải trong quá trình làm bài.",
+            "Duy trì thói quen học tập phụ thuộc hoàn toàn vào sự nhắc nhở, thúc ép từ người khác.",
+            "Khuyến khích người học tự nhận thức, tự đánh giá và tự điều chỉnh hành vi, kết quả học tập của bản thân."
+        ],
+        answer: 3,
+        explanation: "Tự ý thức và tính tự giác phát triển thông qua việc người học tự soi chiếu, tự đánh giá và tự điều chỉnh quá trình học tập của mình."
+    },
+    {
+        id: 85,
+        source: "Bộ 2",
+        question: "Đặc điểm lao động nào phân biệt rõ nhất nghề thầy giáo với các nghề khác cũng có đối tượng quan hệ trực tiếp là con người (như bác sĩ, hướng dẫn viên du lịch)?",
+        options: [
+            "Công cụ lao động chủ yếu của người thầy giáo chính là nhân cách hoàn thiện của bản thân họ.",
+            "Sản phẩm lao động của người thầy giáo có thể nhìn thấy và đánh giá kết quả ngay lập tức.",
+            "Công cụ lao động chủ yếu của người thầy giáo là hệ thống phương tiện kỹ thuật hiện đại.",
+            "Lao động của người thầy giáo chỉ giới hạn nghiêm ngặt trong không gian lớp học và giờ hành chính."
+        ],
+        answer: 0,
+        explanation: "Người giáo viên dùng chính nhân cách, phẩm chất và lối sống mẫu mực của bản thân làm công cụ chủ yếu để giáo dục nhân cách học sinh."
+    },
+    {
+        id: 86,
+        source: "Bộ 2",
+        question: "Theo C. Mác, điểm khác nhau cơ bản nhất giữa con người và con vật là gì?",
+        options: [
+            "Con người có hệ thần kinh tiến hóa hơn.",
+            "Con người có xúc cảm, tình cảm.",
+            "Con người có cơ quan thị giác tinh vi hơn.",
+            "Con người là một chủ thể có ý thức."
+        ],
+        answer: 3,
+        explanation: "Ý thức (gắn với lao động xã hội và ngôn ngữ) là đặc trưng bản chất phân biệt con người với thế giới động vật."
+    },
+    {
+        id: 87,
+        source: "Bộ 2",
+        question: "Khả năng nhận thức cao nhất chỉ có ở con người, giúp con người hiểu được các tri thức đã tiếp thu và được phản ánh thông qua ngôn ngữ là gì?",
+        options: [
+            "Bản năng.",
+            "Vô thức.",
+            "Ý thức.",
+            "Tiềm thức."
+        ],
+        answer: 2,
+        explanation: "Ý thức là hình thức phản ánh tâm lý cao nhất chỉ có ở con người, gắn liền với ngôn ngữ."
+    },
+    {
+        id: 88,
+        source: "Bộ 2",
+        question: "Nhiều học sinh lớp 12 chỉ tập trung học thật giỏi các môn thuộc tổ hợp xét tuyển đại học và tỏ ra thờ ơ, bỏ bê các môn học còn lại. Nguyên nhân tâm lý trực tiếp dẫn đến hiện tượng \"học lệch\" này là gì?",
+        options: [
+            "Hứng thú học tập của học sinh THPT mang tính lựa chọn cao và gắn liền với khuynh hướng nghề nghiệp.",
+            "Năng lực chú ý có chủ định và khả năng phân phối chú ý của học sinh THPT bị suy giảm đáng kể.",
+            "Nội dung chương trình các môn học ngoài tổ hợp xét tuyển không có tính khoa học và thực tiễn.",
+            "Sự phát triển trí tuệ của học sinh THPT không cho phép các em tiếp thu nhiều lĩnh vực tri thức cùng lúc."
+        ],
+        answer: 0,
+        explanation: "Học sinh cuối cấp THPT có hứng thú nhận thức phân hóa rõ rệt theo định hướng chọn ngành, chọn nghề đại học."
+    },
+    {
+        id: 89,
+        source: "Bộ 2",
+        question: "Trong công tác giáo dục đạo đức cho học sinh phổ thông, để chuyển hóa \"tri thức đạo đức\" thành \"niềm tin đạo đức\" vững chắc, biện pháp cốt lõi nhất mà giáo viên cần tổ chức là gì?",
+        options: [
+            "Đưa ra các hình thức kỷ luật nghiêm khắc đối với những học sinh chưa nắm vững lý thuyết về chuẩn mực đạo đức.",
+            "Tổ chức cho học sinh trực tiếp trải nghiệm và thực hành các chuẩn mực đạo đức trong hoạt động thực tiễn.",
+            "Tăng cường các bài giảng lý thuyết đạo đức kết hợp với việc kiểm tra, đánh giá bằng hình thức trắc nghiệm.",
+            "Tổ chức cho học sinh chép lại và học thuộc lòng các quy tắc ứng xử văn minh trong nhà trường."
+        ],
+        answer: 1,
+        explanation: "Chỉ thông qua trải nghiệm và thực hành trong hoạt động thực tiễn, tri thức đạo đức mới chuyển hóa thành niềm tin đạo đức bền vững."
+    },
+    {
+        id: 90,
+        source: "Bộ 2",
+        question: "Ngưỡng cảm giác là gì?",
+        options: [
+            "Khả năng phản ánh trọn vẹn các thuộc tính bề ngoài của sự vật, hiện tượng khi chúng tác động trực tiếp vào giác quan.",
+            "Mức độ biến đổi của quá trình nhận thức khi xuất hiện các kích thích mới lạ từ môi trường xung quanh.",
+            "Giới hạn của cường độ mà ở đó kích thích gây ra được cảm giác.",
+            "Khả năng duy trì sự tập trung chú ý lâu dài vào một hay một số đối tượng của hoạt động."
+        ],
+        answer: 2,
+        explanation: "Ngưỡng cảm giác là giới hạn cường độ kích thích mà ở đó kích thích gây ra được cảm giác (ngưỡng dưới và ngưỡng trên)."
+    },
+    {
+        id: 91,
+        source: "Bộ 2",
+        question: "Loại trí nhớ phản ánh các ý nghĩ, tư tưởng của con người và gắn liền với hệ thống tín hiệu thứ hai là gì?",
+        options: [
+            "Trí nhớ hình ảnh.",
+            "Trí nhớ cảm xúc.",
+            "Trí nhớ từ ngữ - logic.",
+            "Trí nhớ vận động."
+        ],
+        answer: 2,
+        explanation: "Trí nhớ từ ngữ - logic ghi giữ và tái hiện các ý nghĩ, khái niệm, tư tưởng gắn liền với ngôn ngữ (hệ thống tín hiệu thứ hai)."
+    },
+    {
+        id: 92,
+        source: "Bộ 2",
+        question: "Khi viết bảng việc giáo viên sử dụng màu sắc khác biệt để gạch chân các từ khóa là ứng dụng quy luật tri giác nào?",
+        options: [
+            "Quy luật tính lựa chọn của tri giác.",
+            "Quy luật tổng giác.",
+            "Quy luật ảo ảnh.",
+            "Quy luật tính ổn định của tri giác."
+        ],
+        answer: 0,
+        explanation: "Dùng màu sắc và gạch chân giúp tách từ khóa (đối tượng tri giác) nổi bật lên khỏi nền bảng (bối cảnh)."
+    },
+    {
+        id: 93,
+        source: "Bộ 2",
+        question: "Khả năng cùng một lúc chú ý đầy đủ đến nhiều đối tượng hay nhiều hoạt động khác nhau một cách có chủ định là thuộc tính nào?",
+        options: [
+            "Sự di chuyển chú ý.",
+            "Sự bền vững chú ý.",
+            "Sức tập trung chú ý.",
+            "Sự phân phối chú ý."
+        ],
+        answer: 3,
+        explanation: "Sự phân phối chú ý là khả năng hướng ý thức đồng thời vào nhiều đối tượng hoặc nhiều hoạt động khác nhau một cách có chủ định."
+    },
+    {
+        id: 94,
+        source: "Bộ 2",
+        question: "Sự tri giác sai lệch về sự vật hiện tượng một cách khách quan trong những điều kiện nhất định gọi là hiện tượng gì?",
+        options: [
+            "Ảo ảnh tri giác.",
+            "Tính lựa chọn của tri giác.",
+            "Tổng giác.",
+            "Tính có ý nghĩa của tri giác."
+        ],
+        answer: 0,
+        explanation: "Ảo ảnh tri giác là sự phản ánh sai lệch một cách khách quan về đối tượng do các điều kiện tác động nhất định."
+    },
+    {
+        id: 95,
+        source: "Bộ 2",
+        question: "Trong tiết sinh hoạt lớp ở bậc THCS, khi một học sinh vi phạm nội quy, giáo viên cần đặc biệt lưu ý điều gì về tâm lý lứa tuổi của các em?",
+        options: [
+            "Giao toàn bộ quyền quyết định hình thức kỷ luật cho ban cán sự lớp để đề cao tính tự quản của thiếu niên.",
+            "Tránh dùng những lời lẽ xúc phạm danh dự trước tập thể hoặc để tập thể tẩy chay, cô lập cá nhân em đó.",
+            "Yêu cầu cả lớp lên án gay gắt hành vi của bạn để tạo áp lực tâm lý giúp em đó nhanh chóng sửa chữa.",
+            "Chuyển ngay học sinh vi phạm sang lớp khác để tránh làm ảnh hưởng xấu đến phong trào thi đua chung."
+        ],
+        answer: 1,
+        explanation: "Thiếu niên có lòng tự trọng cao và rất nhạy cảm với sự đánh giá của bạn bè; phê bình xúc phạm trước lớp dễ gây tổn thương tâm lý nặng nề."
+    },
+    {
+        id: 96,
+        source: "Bộ 2",
+        question: "Cách sáng tạo hình ảnh mới trong tưởng tượng bằng cách kết hợp các bộ phận của nhiều sự vật lại mà các bộ phận vẫn giữ nguyên gọi là gì?",
+        options: [
+            "Điển hình hóa.",
+            "Chắp ghép.",
+            "Liên hợp.",
+            "Loại suy."
+        ],
+        answer: 1,
+        explanation: "Chắp ghép là cách ghép các bộ phận của nhiều sự vật khác nhau thành hình ảnh mới mà các bộ phận đó vẫn giữ nguyên đặc điểm ban đầu."
+    }
