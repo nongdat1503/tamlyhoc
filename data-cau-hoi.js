@@ -1822,7 +1822,7 @@ const QUESTIONS_DATA = [
         answer: 0,
         explanation: "Quy luật di chuyển của tình cảm là hiện tượng tình cảm, xúc cảm của con người có thể lan truyền, chuyển dịch từ đối tượng (hoặc con người) này sang các đối tượng, sự vật hay con người khác có liên quan đến đối tượng gây nên tình cảm ban đầu."
     }
-```[cite: 5]
+
 
 
 ];
